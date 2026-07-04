@@ -1,5 +1,6 @@
 @import url("fontawesome-all.min.css");
 @import url("https://fonts.googleapis.com/css?family=Roboto:100,300,100italic,300italic");
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
 
 /*
 	Landed by Pixelarity
@@ -3289,8 +3290,18 @@ body.landing .dropotron.level-0 {
 	z-index: 100;
 }
 
+#header img {
+	height: 3em;
+	width: 3em;
+	display: inline-block;
+	vertical-align: middle;
+	margin-right: .25em;
+}
+
 #header h1 {
 	height: inherit;
+	font-family: "Audiowide", sans-serif;
+	font-style: normal;
 	left: 1.25em;
 	line-height: inherit;
 	margin: 0;
@@ -3409,6 +3420,8 @@ body.landing #header {
 
 #banner .content header h2 {
 	font-size: 2.5em;
+	font-family: "Audiowide", sans-serif;
+	font-style: normal;
 	margin: 0;
 }
 
@@ -3819,6 +3832,8 @@ body.is-touch #banner {
 	#titleBar .title {
 		color: #ffffff;
 		display: block;
+		font-family: "Audiowide", sans-serif;
+		font-style: normal;
 		font-weight: 300;
 		height: 44px;
 		line-height: 44px;
