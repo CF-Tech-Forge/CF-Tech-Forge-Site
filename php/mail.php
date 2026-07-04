@@ -13,8 +13,7 @@ require '../PHPMailer/SMTP.php';
 
 $name = $email = $message = "";
 
-function cleanInput($data)
-{
+function cleanInput($data) {
     $data = trim($data);
     $data = stripcslashes($data);
     $data = htmlspecialchars($data);
